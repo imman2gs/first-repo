@@ -9,3 +9,5 @@ True == False
 
 # Compare a boolean with an integer
 True == 1
+
+# test new line code
